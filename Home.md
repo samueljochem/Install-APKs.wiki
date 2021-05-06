@@ -1,1 +1,1 @@
-Welcome to the install-apk wiki!
+Here you can Browse all about .apk-File Installation for Android.
