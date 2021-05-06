@@ -17,8 +17,8 @@ Note:If your app is targeting API level higher than 25 you need to hold `Manifes
 
 See also:
 
-    EXTRA_INSTALLER_PACKAGE_NAME
-    EXTRA_NOT_UNKNOWN_SOURCE
-    EXTRA_RETURN_RESULT
+    `EXTRA_INSTALLER_PACKAGE_NAME`
+    `EXTRA_NOT_UNKNOWN_SOURCE`
+    `EXTRA_RETURN_RESULT`
 
 Constant Value: "android.intent.action.INSTALL_PACKAGE" 
